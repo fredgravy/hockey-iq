@@ -1,6 +1,6 @@
 // Network first, cache fallback: updates show up right away at home, and the
 // app still opens from cache if the server can't be reached.
-const CACHE = 'hockey-iq-v33';
+const CACHE = 'hockey-iq-v34';
 const FILES = ['./', './index.html', './manifest.webmanifest', './vendor/three.module.min.js',
   './vendor/addons/webxr/VRButton.js', './vendor/addons/controls/OrbitControls.js',
   './vendor/addons/geometries/RoundedBoxGeometry.js', './vendor/addons/loaders/GLTFLoader.js', './vendor/addons/utils/BufferGeometryUtils.js',
