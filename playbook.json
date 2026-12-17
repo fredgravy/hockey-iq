@@ -1,0 +1,1666 @@
+{
+ "scenarios": [
+  {
+   "id": "d-weak-side-swing",
+   "prompt": "Puck on your stick at the hash marks. Who is open?",
+   "tip": "Check the far side before you move it.",
+   "good": "Swung it to the weak side. Nice read!",
+   "why": "The strong-side winger had a man on him. The far side was wide open.",
+   "me": {
+    "x": 4,
+    "z": 20
+   },
+   "puck": {
+    "x": 9,
+    "z": 26
+   },
+   "pressure": {
+    "x": 9,
+    "z": 23
+   },
+   "teammates": [
+    {
+     "name": "right winger",
+     "x": 11,
+     "z": 13,
+     "open": false
+    },
+    {
+     "name": "left winger",
+     "x": -11,
+     "z": 13,
+     "open": true
+    },
+    {
+     "name": "centre",
+     "x": 0,
+     "z": 9,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "d-reverse-to-partner",
+   "prompt": "Forechecker coming hard. Where does it go?",
+   "tip": "If the wingers are covered, your partner is behind the net.",
+   "good": "Reversed it to your partner. Pressure beaten!",
+   "why": "Both wingers were covered. Your D partner was free behind the net.",
+   "me": {
+    "x": -5,
+    "z": 24
+   },
+   "puck": {
+    "x": -9,
+    "z": 28
+   },
+   "pressure": {
+    "x": -6,
+    "z": 18
+   },
+   "teammates": [
+    {
+     "name": "left winger",
+     "x": -11,
+     "z": 14,
+     "open": false
+    },
+    {
+     "name": "right winger",
+     "x": 11,
+     "z": 14,
+     "open": false
+    },
+    {
+     "name": "D partner",
+     "x": 4,
+     "z": 27.5,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "f-neutral-stretch",
+   "prompt": "You have it at your blue line. Who is open?",
+   "tip": "Look up ice first. The far blue line is the stretch pass.",
+   "good": "Stretch pass! That springs a rush.",
+   "why": "The centre in the middle had a checker on him. The winger at the far blue line was free.",
+   "me": {
+    "x": 2,
+    "z": 9
+   },
+   "puck": {
+    "x": 6,
+    "z": 15
+   },
+   "pressure": {
+    "x": 3,
+    "z": 3
+   },
+   "teammates": [
+    {
+     "name": "centre",
+     "x": 0,
+     "z": 2,
+     "open": false
+    },
+    {
+     "name": "right winger",
+     "x": 10,
+     "z": -6,
+     "open": true
+    },
+    {
+     "name": "left D",
+     "x": -7,
+     "z": 12,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "f-half-wall-back-door",
+   "prompt": "You have it on the half wall. Who's open?",
+   "tip": "Look past the slot to the far post.",
+   "good": "Back-door pass! Tap-in coming.",
+   "why": "The slot was covered. The winger sneaking to the far post was all alone.",
+   "me": {
+    "x": 10,
+    "z": -12
+   },
+   "puck": {
+    "x": 11,
+    "z": -4
+   },
+   "pressure": {
+    "x": 7,
+    "z": -16
+   },
+   "teammates": [
+    {
+     "name": "centre in the slot",
+     "x": 0,
+     "z": -18,
+     "open": false
+    },
+    {
+     "name": "left winger at the far post",
+     "x": -3,
+     "z": -23,
+     "open": true
+    },
+    {
+     "name": "right D at the point",
+     "x": 7,
+     "z": -6,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "oz-back-door-n1-ab3f",
+   "prompt": "You have it on the half wall. Who's open?",
+   "tip": "Look past the slot to the far post.",
+   "good": "Back-door pass! Tap-in coming.",
+   "why": "The slot was covered. Your winger sneaking to the far post was all alone.",
+   "me": {
+    "x": 9.1,
+    "z": -13.1
+   },
+   "puck": {
+    "x": 11.0,
+    "z": -9.3
+   },
+   "pressure": {
+    "x": 8.0,
+    "z": -18.5
+   },
+   "teammates": [
+    {
+     "name": "centre in the slot",
+     "x": -1.5,
+     "z": -17.8,
+     "open": false
+    },
+    {
+     "name": "left winger at the far post",
+     "x": -1.7,
+     "z": -23.5,
+     "open": true
+    },
+    {
+     "name": "right D at the point",
+     "x": 7.5,
+     "z": -8.1,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "oz-low-high-m1-6ece",
+   "prompt": "You've got it low on the wall. Who's open?",
+   "tip": "When the slot is crowded, look high to the point.",
+   "good": "Right to the net front! Great chance.",
+   "why": "Checkers went to the point and the far post. Your centre at the net front was all alone.",
+   "me": {
+    "x": -9.5,
+    "z": -19.8
+   },
+   "puck": {
+    "x": -11.1,
+    "z": -26.4
+   },
+   "pressure": {
+    "x": -6.3,
+    "z": -23.5
+   },
+   "teammates": [
+    {
+     "name": "left D at the point",
+     "x": -9.3,
+     "z": -9.1,
+     "open": false
+    },
+    {
+     "name": "centre at the net front",
+     "x": -1.1,
+     "z": -21.3,
+     "open": true
+    },
+    {
+     "name": "right winger at the far post",
+     "x": 4.1,
+     "z": -24.3,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "oz-back-door-n2-cb30",
+   "prompt": "You have it on the half wall. Who's open?",
+   "tip": "Look past the slot to the far post.",
+   "good": "Back to the point. Shot coming!",
+   "why": "Their checkers sagged low into the slot. Your D at the point had nobody near him.",
+   "me": {
+    "x": 9.6,
+    "z": -14.3
+   },
+   "puck": {
+    "x": 11.6,
+    "z": -9.3
+   },
+   "pressure": {
+    "x": 7.4,
+    "z": -18.5
+   },
+   "teammates": [
+    {
+     "name": "centre in the slot",
+     "x": 0.8,
+     "z": -18.4,
+     "open": false
+    },
+    {
+     "name": "left winger at the far post",
+     "x": -2.1,
+     "z": -22.5,
+     "open": false
+    },
+    {
+     "name": "right D at the point",
+     "x": 5.6,
+     "z": -8.6,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "d-strong-boards-m0-353b",
+   "prompt": "You've got it in the corner. Where's the outlet?",
+   "tip": "Look up the boards on your side first.",
+   "good": "Up the boards. That's the safe play!",
+   "why": "The centre had a checker on him. Your winger on the wall had room, and the boards are the safe way out.",
+   "me": {
+    "x": 8.6,
+    "z": 23.7
+   },
+   "puck": {
+    "x": 1.6,
+    "z": 28.0
+   },
+   "pressure": {
+    "x": 1.7,
+    "z": 20.2
+   },
+   "teammates": [
+    {
+     "name": "right winger on the wall",
+     "x": 11.2,
+     "z": 14.3,
+     "open": true
+    },
+    {
+     "name": "centre",
+     "x": 2.5,
+     "z": 13.1,
+     "open": false
+    },
+    {
+     "name": "left winger",
+     "x": -9.3,
+     "z": 13.5,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "nz-regroup-m0-ee43",
+   "prompt": "Their D are lined up at the blue line. Where now?",
+   "tip": "No room up ice? Your D are always an option.",
+   "good": "Back to the D. Smart regroup!",
+   "why": "Their D were waiting at the blue line and the wingers had checkers. Back to the D lets everyone regroup.",
+   "me": {
+    "x": -0.9,
+    "z": -2.5
+   },
+   "puck": {
+    "x": -6.5,
+    "z": 4.2
+   },
+   "pressure": {
+    "x": -0.4,
+    "z": -7.9
+   },
+   "teammates": [
+    {
+     "name": "right D",
+     "x": 5.6,
+     "z": 8.1,
+     "open": true
+    },
+    {
+     "name": "right winger",
+     "x": 9.2,
+     "z": -6.9,
+     "open": false
+    },
+    {
+     "name": "left winger",
+     "x": -10.5,
+     "z": -6.7,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "oz-high-slot-n0-6693",
+   "prompt": "You're deep on the wall with the puck. Who's open?",
+   "tip": "Their D love to sink to the net. Check the high slot.",
+   "good": "High slot! Great shooting spot.",
+   "why": "Their D sank to the net and covered the far post. Your centre in the high slot was wide open.",
+   "me": {
+    "x": -8.7,
+    "z": -19.8
+   },
+   "puck": {
+    "x": -10.5,
+    "z": -27.0
+   },
+   "pressure": {
+    "x": -5.0,
+    "z": -22.9
+   },
+   "teammates": [
+    {
+     "name": "centre in the high slot",
+     "x": 0.4,
+     "z": -11.7,
+     "open": true
+    },
+    {
+     "name": "right winger at the far post",
+     "x": 4.4,
+     "z": -23.5,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "nz-winger-speed-m0-c360",
+   "prompt": "Your partner just passed it to you. Who's open?",
+   "tip": "Look for the teammate already skating hard.",
+   "good": "Hit him in stride. Now that's speed!",
+   "why": "The centre was standing still with a checker on him. Your left winger was flying up the wall, a step ahead.",
+   "me": {
+    "x": 3.0,
+    "z": 11.4
+   },
+   "puck": {
+    "x": -5.0,
+    "z": 14.5
+   },
+   "pressure": {
+    "x": 1.1,
+    "z": 4.3
+   },
+   "teammates": [
+    {
+     "name": "left winger",
+     "x": -7.5,
+     "z": -0.7,
+     "open": true
+    },
+    {
+     "name": "centre",
+     "x": 1.9,
+     "z": -4.2,
+     "open": false
+    },
+    {
+     "name": "right winger",
+     "x": 9.3,
+     "z": 0.5,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "d-centre-low-n0-a250",
+   "prompt": "Puck in your corner. Who's your outlet?",
+   "tip": "Look low first. Your centre swings back to help.",
+   "good": "Short pass to your centre. Easy breakout!",
+   "why": "Both wingers had checkers. Your centre swung low under the forecheck, so the short pass was there.",
+   "me": {
+    "x": 6.0,
+    "z": 23.3
+   },
+   "puck": {
+    "x": 10.7,
+    "z": 27.0
+   },
+   "pressure": {
+    "x": 3.1,
+    "z": 17.0
+   },
+   "teammates": [
+    {
+     "name": "centre swinging low",
+     "x": 0.1,
+     "z": 21.4,
+     "open": true
+    },
+    {
+     "name": "right winger",
+     "x": 11.6,
+     "z": 14.7,
+     "open": false
+    },
+    {
+     "name": "left winger",
+     "x": -11.9,
+     "z": 10.9,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "oz-2on1-m1-4be8",
+   "prompt": "2-on-1! Watch their D. Who's open?",
+   "tip": "Whoever their D doesn't take is your play.",
+   "good": "Dropped it to the trailer. Smart!",
+   "why": "Their D took away the pass and a backchecker caught your winger. The trailer coming late was open.",
+   "me": {
+    "x": 6.2,
+    "z": -10.4
+   },
+   "puck": {
+    "x": 6.1,
+    "z": -2.3
+   },
+   "pressure": {
+    "x": 3.0,
+    "z": -14.9
+   },
+   "teammates": [
+    {
+     "name": "left winger driving the net",
+     "x": -2.5,
+     "z": -11.8,
+     "open": false
+    },
+    {
+     "name": "trailer",
+     "x": -1.2,
+     "z": -4.3,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "oz-2on1-n0-cbef",
+   "prompt": "2-on-1! Watch their D. Who's open?",
+   "tip": "Whoever their D doesn't take is your play.",
+   "good": "Their D came to you, so you passed. Perfect 2-on-1!",
+   "why": "On a 2-on-1, watch the D. He came at you, so your winger driving the net was free.",
+   "me": {
+    "x": -6.7,
+    "z": -11.5
+   },
+   "puck": {
+    "x": -4.0,
+    "z": -3.1
+   },
+   "pressure": {
+    "x": -2.1,
+    "z": -15.4
+   },
+   "teammates": [
+    {
+     "name": "right winger driving the net",
+     "x": 3.2,
+     "z": -14.4,
+     "open": true
+    },
+    {
+     "name": "trailer",
+     "x": -0.6,
+     "z": -2.2,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "oz-2on1-n1-8447",
+   "prompt": "2-on-1! Watch their D. Who's open?",
+   "tip": "Whoever their D doesn't take is your play.",
+   "good": "Dropped it to the trailer. Smart!",
+   "why": "Their D took away the pass and a backchecker caught your winger. The trailer coming late was open.",
+   "me": {
+    "x": -5.0,
+    "z": -12.0
+   },
+   "puck": {
+    "x": -5.1,
+    "z": -2.5
+   },
+   "pressure": {
+    "x": -1.9,
+    "z": -17.4
+   },
+   "teammates": [
+    {
+     "name": "right winger driving the net",
+     "x": 3.0,
+     "z": -12.2,
+     "open": false
+    },
+    {
+     "name": "trailer",
+     "x": -0.4,
+     "z": -4.3,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "d-reverse-n0-b743",
+   "prompt": "Forechecker coming hard. Where does it go?",
+   "tip": "If the wingers are covered, look behind you for your partner.",
+   "good": "Up the wall to your winger. Good read!",
+   "why": "The forechecker cut off your partner behind the net. Your left winger on the boards had space.",
+   "me": {
+    "x": -4.4,
+    "z": 24.3
+   },
+   "puck": {
+    "x": -9.3,
+    "z": 28.1
+   },
+   "pressure": {
+    "x": -5.1,
+    "z": 17.6
+   },
+   "teammates": [
+    {
+     "name": "left winger",
+     "x": -11.6,
+     "z": 12.9,
+     "open": true
+    },
+    {
+     "name": "right winger",
+     "x": 11.6,
+     "z": 13.5,
+     "open": false
+    },
+    {
+     "name": "D partner",
+     "x": 4.4,
+     "z": 27.6,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "nz-stretch-m0-9977",
+   "prompt": "You have it at your blue line. Who's open?",
+   "tip": "Look up ice first. The far blue line is the stretch pass.",
+   "good": "Hit your centre in the middle. Nice!",
+   "why": "The checkers went wide with the wingers. Your centre had the middle of the ice to himself.",
+   "me": {
+    "x": -1.6,
+    "z": 8.8
+   },
+   "puck": {
+    "x": -5.1,
+    "z": 15.9
+   },
+   "pressure": {
+    "x": 0.7,
+    "z": 4.9
+   },
+   "teammates": [
+    {
+     "name": "centre",
+     "x": -0.9,
+     "z": -0.0,
+     "open": true
+    },
+    {
+     "name": "left winger at the far blue line",
+     "x": -10.7,
+     "z": -4.6,
+     "open": false
+    },
+    {
+     "name": "right D",
+     "x": 6.4,
+     "z": 12.8,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "nz-winger-speed-n0-ce9f",
+   "prompt": "Your partner just passed it to you. Who's open?",
+   "tip": "Look for the teammate already skating hard.",
+   "good": "Hit him in stride. Now that's speed!",
+   "why": "The centre was standing still with a checker on him. Your right winger was flying up the wall, a step ahead.",
+   "me": {
+    "x": -3.6,
+    "z": 11.9
+   },
+   "puck": {
+    "x": 3.9,
+    "z": 13.5
+   },
+   "pressure": {
+    "x": -2.2,
+    "z": 4.3
+   },
+   "teammates": [
+    {
+     "name": "right winger",
+     "x": 7.5,
+     "z": -1.2,
+     "open": true
+    },
+    {
+     "name": "centre",
+     "x": -1.1,
+     "z": -2.5,
+     "open": false
+    },
+    {
+     "name": "left winger",
+     "x": -8.9,
+     "z": 1.5,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "oz-2on1-m0-ee03",
+   "prompt": "2-on-1! Watch their D. Who's open?",
+   "tip": "Whoever their D doesn't take is your play.",
+   "good": "Their D came to you, so you passed. Perfect 2-on-1!",
+   "why": "On a 2-on-1, watch the D. He came at you, so your winger driving the net was free.",
+   "me": {
+    "x": 7.1,
+    "z": -9.8
+   },
+   "puck": {
+    "x": 5.6,
+    "z": -3.4
+   },
+   "pressure": {
+    "x": 1.3,
+    "z": -16.0
+   },
+   "teammates": [
+    {
+     "name": "left winger driving the net",
+     "x": -4.2,
+     "z": -13.7,
+     "open": true
+    },
+    {
+     "name": "trailer",
+     "x": -1.7,
+     "z": -2.1,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "oz-high-slot-n1-d60b",
+   "prompt": "You're deep on the wall with the puck. Who's open?",
+   "tip": "Their D love to sink to the net. Check the high slot.",
+   "good": "Across to the far post. Tap-in!",
+   "why": "A checker stepped up on the high slot. Your winger at the far post was alone.",
+   "me": {
+    "x": -8.9,
+    "z": -19.4
+   },
+   "puck": {
+    "x": -11.3,
+    "z": -27.1
+   },
+   "pressure": {
+    "x": -5.5,
+    "z": -23.2
+   },
+   "teammates": [
+    {
+     "name": "centre in the high slot",
+     "x": 1.4,
+     "z": -10.7,
+     "open": false
+    },
+    {
+     "name": "right winger at the far post",
+     "x": 3.2,
+     "z": -22.6,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "nz-winger-speed-n2-2a59",
+   "prompt": "Your partner just passed it to you. Who's open?",
+   "tip": "Look for the teammate already skating hard.",
+   "good": "Found your winger with space. Good read!",
+   "why": "A checker went with the fast winger. Your left winger had room to skate into.",
+   "me": {
+    "x": -2.2,
+    "z": 10.4
+   },
+   "puck": {
+    "x": 5.0,
+    "z": 13.4
+   },
+   "pressure": {
+    "x": -1.7,
+    "z": 5.7
+   },
+   "teammates": [
+    {
+     "name": "right winger",
+     "x": 10.0,
+     "z": -2.3,
+     "open": false
+    },
+    {
+     "name": "centre",
+     "x": -1.0,
+     "z": -3.8,
+     "open": false
+    },
+    {
+     "name": "left winger",
+     "x": -9.9,
+     "z": 1.3,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "nz-winger-speed-m2-e55c",
+   "prompt": "Your partner just passed it to you. Who's open?",
+   "tip": "Look for the teammate already skating hard.",
+   "good": "Found your winger with space. Good read!",
+   "why": "A checker went with the fast winger. Your right winger had room to skate into.",
+   "me": {
+    "x": 1.8,
+    "z": 10.1
+   },
+   "puck": {
+    "x": -3.9,
+    "z": 14.5
+   },
+   "pressure": {
+    "x": 1.2,
+    "z": 4.4
+   },
+   "teammates": [
+    {
+     "name": "left winger",
+     "x": -10.0,
+     "z": -0.3,
+     "open": false
+    },
+    {
+     "name": "centre",
+     "x": -0.2,
+     "z": -2.9,
+     "open": false
+    },
+    {
+     "name": "right winger",
+     "x": 9.6,
+     "z": 1.5,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "d-reverse-m2-a5ec",
+   "prompt": "Forechecker coming hard. Where does it go?",
+   "tip": "If the wingers are covered, look behind you for your partner.",
+   "good": "Reversed it to your partner. Pressure beaten!",
+   "why": "Both wingers had checkers and the forechecker came hard. Your D partner behind the net was free.",
+   "me": {
+    "x": 4.5,
+    "z": 24.8
+   },
+   "puck": {
+    "x": 8.6,
+    "z": 28.5
+   },
+   "pressure": {
+    "x": 4.8,
+    "z": 18.1
+   },
+   "teammates": [
+    {
+     "name": "right winger",
+     "x": 10.1,
+     "z": 14.4,
+     "open": false
+    },
+    {
+     "name": "left winger",
+     "x": -10.8,
+     "z": 13.2,
+     "open": false
+    },
+    {
+     "name": "D partner",
+     "x": -3.1,
+     "z": 28.2,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "d-strong-boards-n1-be60",
+   "prompt": "You've got it in the corner. Where's the outlet?",
+   "tip": "Look up the boards on your side first.",
+   "good": "Found your centre in the middle. Great vision!",
+   "why": "The winger on the wall had a checker right on him. Your centre came back low in the middle with nobody near.",
+   "me": {
+    "x": -8.7,
+    "z": 22.2
+   },
+   "puck": {
+    "x": -2.3,
+    "z": 28.2
+   },
+   "pressure": {
+    "x": -2.8,
+    "z": 19.0
+   },
+   "teammates": [
+    {
+     "name": "left winger on the wall",
+     "x": -11.2,
+     "z": 15.7,
+     "open": false
+    },
+    {
+     "name": "centre",
+     "x": -2.2,
+     "z": 12.5,
+     "open": true
+    },
+    {
+     "name": "right winger",
+     "x": 10.3,
+     "z": 11.5,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "d-centre-low-m1-91d7",
+   "prompt": "Puck in your corner. Who's your outlet?",
+   "tip": "Look low first. Your centre swings back to help.",
+   "good": "Great pass to the winger!",
+   "why": "The left winger is open because the centre's checker followed him. The right winger is covered.",
+   "me": {
+    "x": -6.7,
+    "z": 23.7
+   },
+   "puck": {
+    "x": -10.6,
+    "z": 27.4
+   },
+   "pressure": {
+    "x": -4.9,
+    "z": 17.3
+   },
+   "teammates": [
+    {
+     "name": "centre swinging low",
+     "x": -0.9,
+     "z": 20.7,
+     "open": false
+    },
+    {
+     "name": "left winger",
+     "x": -11.3,
+     "z": 13.2,
+     "open": true
+    },
+    {
+     "name": "right winger",
+     "x": 10.3,
+     "z": 12.0,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "nz-stretch-m1-b901",
+   "prompt": "You have it at your blue line. Who's open?",
+   "tip": "Look up ice first. The far blue line is the stretch pass.",
+   "good": "Great pass to the winger!",
+   "why": "Pass to the left winger at the far blue line. He slipped behind the defender and has the far blue line to himself, making him open.",
+   "me": {
+    "x": -2.7,
+    "z": 9.9
+   },
+   "puck": {
+    "x": -5.3,
+    "z": 15.2
+   },
+   "pressure": {
+    "x": 2.4,
+    "z": 4.9
+   },
+   "teammates": [
+    {
+     "name": "centre",
+     "x": -2.6,
+     "z": -0.3,
+     "open": false
+    },
+    {
+     "name": "left winger at the far blue line",
+     "x": -11.1,
+     "z": -6.8,
+     "open": true
+    },
+    {
+     "name": "right D",
+     "x": 7.8,
+     "z": 11.6,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "oz-low-high-n1-87c0",
+   "prompt": "You've got it low on the wall. Who's open?",
+   "tip": "When the slot is crowded, look high to the point.",
+   "good": "Great pass to the centre!",
+   "why": "The centre is open by the net because the defenders went to the point and post, leaving them alone.",
+   "me": {
+    "x": 9.8,
+    "z": -19.9
+   },
+   "puck": {
+    "x": 11.3,
+    "z": -26.0
+   },
+   "pressure": {
+    "x": 5.6,
+    "z": -22.7
+   },
+   "teammates": [
+    {
+     "name": "right D at the point",
+     "x": 7.6,
+     "z": -9.1,
+     "open": false
+    },
+    {
+     "name": "centre at the net front",
+     "x": 1.3,
+     "z": -22.0,
+     "open": true
+    },
+    {
+     "name": "left winger at the far post",
+     "x": -4.0,
+     "z": -25.0,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "d-weak-swing-m1-8d42",
+   "prompt": "Puck on your stick in your own end. Who is open?",
+   "tip": "Check the far side before you move it.",
+   "good": "Great pass to the winger!",
+   "why": "Right winger is open; the forecheck overloaded the puck side, leaving him with space.",
+   "me": {
+    "x": -4.5,
+    "z": 20.3
+   },
+   "puck": {
+    "x": -9.0,
+    "z": 25.0
+   },
+   "pressure": {
+    "x": -8.2,
+    "z": 23.6
+   },
+   "teammates": [
+    {
+     "name": "left winger",
+     "x": -11.9,
+     "z": 13.6,
+     "open": false
+    },
+    {
+     "name": "right winger",
+     "x": 10.3,
+     "z": 14.4,
+     "open": true
+    },
+    {
+     "name": "centre",
+     "x": 0.2,
+     "z": 8.2,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "nz-stretch-n0-7655",
+   "prompt": "You have it at your blue line. Who's open?",
+   "tip": "Look up ice first. The far blue line is the stretch pass.",
+   "good": "Great pass to the centre!",
+   "why": "The centre is open because the checkers went wide, leaving them alone in the middle.",
+   "me": {
+    "x": 1.3,
+    "z": 8.9
+   },
+   "puck": {
+    "x": 4.6,
+    "z": 15.5
+   },
+   "pressure": {
+    "x": -2.3,
+    "z": 4.1
+   },
+   "teammates": [
+    {
+     "name": "centre",
+     "x": 3.5,
+     "z": -0.2,
+     "open": true
+    },
+    {
+     "name": "right winger at the far blue line",
+     "x": 10.0,
+     "z": -5.6,
+     "open": false
+    },
+    {
+     "name": "left D",
+     "x": -7.8,
+     "z": 10.6,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "d-centre-low-m0-d81a",
+   "prompt": "Puck in your corner. Who's your outlet?",
+   "tip": "Look low first. Your centre swings back to help.",
+   "good": "Great job, quick pass!",
+   "why": "Centre swinging low is open; both wingers have checkers.",
+   "me": {
+    "x": -6.7,
+    "z": 24.5
+   },
+   "puck": {
+    "x": -9.3,
+    "z": 27.0
+   },
+   "pressure": {
+    "x": -3.6,
+    "z": 17.7
+   },
+   "teammates": [
+    {
+     "name": "centre swinging low",
+     "x": 0.3,
+     "z": 21.8,
+     "open": true
+    },
+    {
+     "name": "left winger",
+     "x": -11.2,
+     "z": 13.6,
+     "open": false
+    },
+    {
+     "name": "right winger",
+     "x": 10.5,
+     "z": 12.7,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "d-reverse-m0-1033",
+   "prompt": "Forechecker coming hard. Where does it go?",
+   "tip": "If the wingers are covered, look behind you for your partner.",
+   "good": "Great pass to the winger!",
+   "why": "Pass to the right winger. The forechecker is closing down the reverse pass, so the winger on your side is open.",
+   "me": {
+    "x": 4.8,
+    "z": 24.1
+   },
+   "puck": {
+    "x": 8.6,
+    "z": 27.7
+   },
+   "pressure": {
+    "x": 6.3,
+    "z": 18.0
+   },
+   "teammates": [
+    {
+     "name": "right winger",
+     "x": 11.3,
+     "z": 13.3,
+     "open": true
+    },
+    {
+     "name": "left winger",
+     "x": -10.8,
+     "z": 15.3,
+     "open": false
+    },
+    {
+     "name": "D partner",
+     "x": -3.5,
+     "z": 26.9,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "oz-2on1-n1-6d37",
+   "prompt": "2-on-1! Watch their D. Who's open?",
+   "tip": "Whoever their D doesn't take is your play.",
+   "good": "Great pass to the trailer!",
+   "why": "The trailer is open because the defender stayed in the passing lane and a backchecker stopped the winger. Pass to them.",
+   "me": {
+    "x": -7.0,
+    "z": -11.0
+   },
+   "puck": {
+    "x": -6.0,
+    "z": -3.5
+   },
+   "pressure": {
+    "x": -2.7,
+    "z": -15.0
+   },
+   "teammates": [
+    {
+     "name": "right winger driving the net",
+     "x": 3.5,
+     "z": -14.4,
+     "open": false
+    },
+    {
+     "name": "trailer",
+     "x": 1.7,
+     "z": -3.5,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "d-weak-swing-n0-11ac",
+   "prompt": "Puck on your stick in your own end. Who is open?",
+   "tip": "Check the far side before you move it.",
+   "good": "Great pass to the winger!",
+   "why": "The right winger is open because the defender cheated across the ice, giving the winger space to receive the pass.",
+   "me": {
+    "x": 3.1,
+    "z": 19.7
+   },
+   "puck": {
+    "x": 8.9,
+    "z": 27.0
+   },
+   "pressure": {
+    "x": 9.9,
+    "z": 22.3
+   },
+   "teammates": [
+    {
+     "name": "right winger",
+     "x": 11.1,
+     "z": 13.7,
+     "open": true
+    },
+    {
+     "name": "left winger",
+     "x": -11.6,
+     "z": 11.9,
+     "open": false
+    },
+    {
+     "name": "centre",
+     "x": 1.4,
+     "z": 9.5,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "oz-back-door-n2-a36d",
+   "prompt": "You have it on the half wall. Who's open?",
+   "tip": "Look past the slot to the far post.",
+   "good": "Great pass to the open D!",
+   "why": "The centre and left winger are covered, so the D at the point is open for a shot. Passing to him helps set up a good scoring chance.",
+   "me": {
+    "x": 11.0,
+    "z": -12.8
+   },
+   "puck": {
+    "x": 11.6,
+    "z": -9.1
+   },
+   "pressure": {
+    "x": 7.6,
+    "z": -18.0
+   },
+   "teammates": [
+    {
+     "name": "centre in the slot",
+     "x": 0.4,
+     "z": -18.3,
+     "open": false
+    },
+    {
+     "name": "left winger at the far post",
+     "x": -3.6,
+     "z": -22.4,
+     "open": false
+    },
+    {
+     "name": "right D at the point",
+     "x": 8.0,
+     "z": -8.9,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "oz-high-slot-n1-a140",
+   "prompt": "You're deep on the wall with the puck. Who's open?",
+   "tip": "Their D love to sink to the net. Check the high slot.",
+   "good": "Great pass to the open winger!",
+   "why": "Pass to the right winger at the far post. The checker moved to the high slot, leaving the far post open.",
+   "me": {
+    "x": -9.8,
+    "z": -20.5
+   },
+   "puck": {
+    "x": -10.3,
+    "z": -27.1
+   },
+   "pressure": {
+    "x": -5.9,
+    "z": -23.2
+   },
+   "teammates": [
+    {
+     "name": "centre in the high slot",
+     "x": -1.5,
+     "z": -13.4,
+     "open": false
+    },
+    {
+     "name": "right winger at the far post",
+     "x": 3.2,
+     "z": -22.1,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "d-reverse-m2-e835",
+   "prompt": "Forechecker coming hard. Where does it go?",
+   "tip": "If the wingers are covered, look behind you for your partner.",
+   "good": "Great job, keep it up!",
+   "why": "Pass to the D partner. The left winger and right winger are covered by checkers, but your D partner is open behind the net.",
+   "me": {
+    "x": 4.1,
+    "z": 24.1
+   },
+   "puck": {
+    "x": 9.4,
+    "z": 27.5
+   },
+   "pressure": {
+    "x": 4.9,
+    "z": 17.2
+   },
+   "teammates": [
+    {
+     "name": "right winger",
+     "x": 10.9,
+     "z": 12.6,
+     "open": false
+    },
+    {
+     "name": "left winger",
+     "x": -11.1,
+     "z": 15.0,
+     "open": false
+    },
+    {
+     "name": "D partner",
+     "x": -4.6,
+     "z": 27.7,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "oz-back-door-m2-58c6",
+   "prompt": "You have it on the half wall. Who's open?",
+   "tip": "Look past the slot to the far post.",
+   "good": "Great pass to the D!",
+   "why": "The D at the point is open because the checkers sagged low. Pass to them for a shot.",
+   "me": {
+    "x": -10.6,
+    "z": -13.9
+   },
+   "puck": {
+    "x": -11.1,
+    "z": -8.2
+   },
+   "pressure": {
+    "x": -8.3,
+    "z": -17.5
+   },
+   "teammates": [
+    {
+     "name": "centre in the slot",
+     "x": 0.5,
+     "z": -17.3,
+     "open": false
+    },
+    {
+     "name": "right winger at the far post",
+     "x": 4.0,
+     "z": -23.9,
+     "open": false
+    },
+    {
+     "name": "left D at the point",
+     "x": -6.8,
+     "z": -8.2,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "nz-winger-speed-m2-1b2c",
+   "prompt": "Your partner just passed it to you. Who's open?",
+   "tip": "Look for the teammate already skating hard.",
+   "good": "Great job, fast pass!",
+   "why": "A checker went with the fast winger. Your right winger had room to skate into.",
+   "me": {
+    "x": 3.2,
+    "z": 11.0
+   },
+   "puck": {
+    "x": -5.2,
+    "z": 13.5
+   },
+   "pressure": {
+    "x": 0.6,
+    "z": 4.1
+   },
+   "teammates": [
+    {
+     "name": "left winger",
+     "x": -8.3,
+     "z": 0.3,
+     "open": false
+    },
+    {
+     "name": "centre",
+     "x": 2.4,
+     "z": -2.5,
+     "open": false
+    },
+    {
+     "name": "right winger",
+     "x": 8.8,
+     "z": 1.0,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "oz-back-door-n1-073d",
+   "prompt": "You have it on the half wall. Who's open?",
+   "tip": "Look past the slot to the far post.",
+   "good": "Great pass to the open winger!",
+   "why": "The defender was focusing on the slot and puck, leaving the winger free at the far post.",
+   "me": {
+    "x": 10.3,
+    "z": -13.8
+   },
+   "puck": {
+    "x": 11.7,
+    "z": -9.8
+   },
+   "pressure": {
+    "x": 7.5,
+    "z": -18.9
+   },
+   "teammates": [
+    {
+     "name": "centre in the slot",
+     "x": 1.4,
+     "z": -18.2,
+     "open": false
+    },
+    {
+     "name": "left winger at the far post",
+     "x": -2.2,
+     "z": -23.7,
+     "open": true
+    },
+    {
+     "name": "right D at the point",
+     "x": 5.7,
+     "z": -8.1,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "d-weak-swing-n1-547d",
+   "prompt": "Puck on your stick in your own end. Who is open?",
+   "tip": "Check the far side before you move it.",
+   "good": "Great pass to the winger!",
+   "why": "The left winger is open because the defender is covering the winger on the other side. Pass there for a clean play.",
+   "me": {
+    "x": 3.8,
+    "z": 19.1
+   },
+   "puck": {
+    "x": 9.0,
+    "z": 25.5
+   },
+   "pressure": {
+    "x": 8.7,
+    "z": 23.7
+   },
+   "teammates": [
+    {
+     "name": "right winger",
+     "x": 11.2,
+     "z": 11.6,
+     "open": false
+    },
+    {
+     "name": "left winger",
+     "x": -11.0,
+     "z": 13.6,
+     "open": true
+    },
+    {
+     "name": "centre",
+     "x": 0.9,
+     "z": 9.8,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "d-reverse-n2-3943",
+   "prompt": "Forechecker coming hard. Where does it go?",
+   "tip": "If the wingers are covered, look behind you for your partner.",
+   "good": "Great pass to the open defender!",
+   "why": "The right winger and left winger are covered. Pass to the D partner behind the net for a clean play.",
+   "me": {
+    "x": -4.5,
+    "z": 24.1
+   },
+   "puck": {
+    "x": -9.4,
+    "z": 27.9
+   },
+   "pressure": {
+    "x": -6.0,
+    "z": 18.1
+   },
+   "teammates": [
+    {
+     "name": "left winger",
+     "x": -10.6,
+     "z": 12.5,
+     "open": false
+    },
+    {
+     "name": "right winger",
+     "x": 10.2,
+     "z": 13.5,
+     "open": false
+    },
+    {
+     "name": "D partner",
+     "x": 3.5,
+     "z": 27.2,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "d-strong-boards-m1-6655",
+   "prompt": "You've got it in the corner. Where's the outlet?",
+   "tip": "Look up the boards on your side first.",
+   "good": "Nice pass to the centre!",
+   "why": "The winger on the wall had a checker right on him. Your centre came back low in the middle with nobody near.",
+   "me": {
+    "x": 8.0,
+    "z": 22.8
+   },
+   "puck": {
+    "x": 2.8,
+    "z": 27.5
+   },
+   "pressure": {
+    "x": 2.4,
+    "z": 19.9
+   },
+   "teammates": [
+    {
+     "name": "right winger on the wall",
+     "x": 11.8,
+     "z": 15.5,
+     "open": false
+    },
+    {
+     "name": "centre",
+     "x": 1.6,
+     "z": 15.5,
+     "open": true
+    },
+    {
+     "name": "left winger",
+     "x": -9.5,
+     "z": 11.1,
+     "open": false
+    }
+   ]
+  },
+  {
+   "id": "oz-high-slot-m1-141d",
+   "prompt": "You're deep on the wall with the puck. Who's open?",
+   "tip": "Their D love to sink to the net. Check the high slot.",
+   "good": "Great pass to the winger!",
+   "why": "Pass to the left winger at the far post. The centre is covered by a checker, so the far post is open.",
+   "me": {
+    "x": 8.8,
+    "z": -20.2
+   },
+   "puck": {
+    "x": 11.4,
+    "z": -26.2
+   },
+   "pressure": {
+    "x": 6.1,
+    "z": -22.7
+   },
+   "teammates": [
+    {
+     "name": "centre in the high slot",
+     "x": -1.1,
+     "z": -12.7,
+     "open": false
+    },
+    {
+     "name": "left winger at the far post",
+     "x": -1.9,
+     "z": -22.1,
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "d-strong-boards-n0-70d1",
+   "prompt": "You've got it in the corner. Where's the outlet?",
+   "tip": "Look up the boards on your side first.",
+   "good": "Great pass to the winger!",
+   "why": "Pass to the left winger on the wall. The D stayed back, giving him space to receive the pass.",
+   "me": {
+    "x": -8.1,
+    "z": 23.4
+   },
+   "puck": {
+    "x": -2.0,
+    "z": 27.9
+   },
+   "pressure": {
+    "x": -3.0,
+    "z": 19.4
+   },
+   "teammates": [
+    {
+     "name": "left winger on the wall",
+     "x": -11.9,
+     "z": 14.8,
+     "open": true
+    },
+    {
+     "name": "centre",
+     "x": -0.6,
+     "z": 14.9,
+     "open": false
+    },
+    {
+     "name": "right winger",
+     "x": 11.0,
+     "z": 10.9,
+     "open": false
+    }
+   ]
+  }
+ ]
+}
